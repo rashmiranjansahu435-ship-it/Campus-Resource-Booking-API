@@ -184,7 +184,6 @@ Campus Resource Booking API/
 ## 📚 Learning & Interview Guides
 
 - **[GUIDE.md](GUIDE.md)**: Complete step-by-step guide explaining backend concepts, REST, databases, and line-by-line code breakdowns.
-- **[INTERVIEW_QA.md](INTERVIEW_QA.md)**: Practice interview questions, architecture explanations, live-coding solutions, and follow-up Q&A.
 
 ---
 
