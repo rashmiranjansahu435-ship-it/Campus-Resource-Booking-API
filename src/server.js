@@ -38,6 +38,24 @@ app.use(express.json());
 // ROUTES MOUNTING
 // ----------------------------------------------------------------------------
 
+// Root Welcome Endpoint (returns API overview when visiting base URL)
+app.get('/', (req, res) => {
+  return res.status(200).json({
+    success: true,
+    message: 'Welcome to the Campus Resource Booking API!',
+    documentation: 'See README.md and GUIDE.md for full instructions.',
+    available_endpoints: {
+      health_check: 'GET /api/health',
+      all_resources: 'GET /api/resources',
+      filter_resources_by_type: 'GET /api/resources?type=ROOM',
+      resource_details: 'GET /api/resources/:id',
+      all_bookings: 'GET /api/bookings',
+      create_booking: 'POST /api/bookings',
+      cancel_booking: 'DELETE /api/bookings/:id'
+    }
+  });
+});
+
 // Health Check Endpoint (useful to verify if server is online)
 app.get('/api/health', (req, res) => {
   return res.status(200).json({
